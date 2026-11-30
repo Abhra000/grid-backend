@@ -289,6 +289,18 @@ html.m .br-hd{padding:8px 14px}html.m .br-row{padding:10px 14px;border-radius:0}
   </div>
 </header>
 
+<!-- Scrolling disclaimer bar (pauses on hover) -->
+<style>
+.disc-bar{background:#FFF7E6;border-top:1px solid #F0D9A8;border-bottom:1px solid #F0D9A8;overflow:hidden;white-space:nowrap}
+.disc-track{display:inline-block;white-space:nowrap;animation:discScroll 42s linear infinite;padding:6px 0;font-size:12.5px;color:#7A5A1E;font-weight:600;letter-spacing:.2px;will-change:transform}
+.disc-bar:hover .disc-track{animation-play-state:paused}
+.disc-track b{color:#B4531E}
+.disc-track span.seg{padding:0 3vw}
+@keyframes discScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:700px){.disc-track{font-size:11.5px;animation-duration:30s}}
+</style>
+<div class="disc-bar" id="discBar"><div class="disc-track"><span class="seg"><b>⚠ Disclaimer:</b> This ready reckoner is maintained by the IT Team and shows the latest commission rates received from Sales and the date received. Sales must confirm the final applicable rate with the insurer before quoting to the customer.</span><span class="seg"><b>⚠ Disclaimer:</b> This ready reckoner is maintained by the IT Team and shows the latest commission rates received from Sales and the date received. Sales must confirm the final applicable rate with the insurer before quoting to the customer.</span></div></div>
+
 <div class="login-wrap hidden" id="loginView">
   <div class="modal">
     <div class="mh"><h3>Sign in</h3><p>Use your Ideal Insurance office account</p></div>
